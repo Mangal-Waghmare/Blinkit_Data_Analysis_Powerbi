@@ -23,6 +23,8 @@ This dashboard provides actionable business intelligence for quick-commerce oper
 * **No. of Items:** Total volume of products sold.
 * **Average Rating:** Mean customer satisfaction score (1–5 scale).
 
+* <img width="1848" height="713" alt="Coffee Shop" src="https://github.com/Mangal-Waghmare/Blinkit_Data_Analysis_Powerbi/blob/main/Blinkit.png" />
+
 ---
 
 ## 🛠️ Tech Stack & Tools
